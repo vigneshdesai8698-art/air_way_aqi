@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f5f7f6;
+  --bg-surface: #ffffff;
+  --bg-subtle: #edf2ef;
+  --text-primary: #111815;
+  --text-secondary: #4b5c54;
+  --border-subtle: #dce5e0;
+  --brand-forest: #064e3b;
+  --brand-emerald: #10b981;
+}
+
+.dark {
+  --bg-canvas: #0b110e;
+  --bg-surface: #121b17;
+  --bg-subtle: #192620;
+  --text-primary: #f1f5f3;
+  --text-secondary: #9cb0a5;
+  --border-subtle: #24362e;
+  --brand-forest: #059669;
+  --brand-emerald: #34d399;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.subtle-panel {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
